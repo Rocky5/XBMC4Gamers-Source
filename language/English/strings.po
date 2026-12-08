@@ -8840,3 +8840,7 @@ msgstr ""
 msgctxt "#34007"
 msgid "- Secondary DNS"
 msgstr ""
+
+msgctxt "#34008"
+msgid "Steel Battalion controller"
+msgstr ""
